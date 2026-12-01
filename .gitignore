@@ -1,0 +1,5 @@
+bin/
+obj/
+.vs/
+wwwroot/resumes/*
+appsettings.Development.json
